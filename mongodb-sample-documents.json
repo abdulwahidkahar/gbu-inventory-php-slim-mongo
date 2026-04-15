@@ -1,0 +1,35 @@
+[
+  {
+    "sku": "GBU-101",
+    "name": "Printer Thermal",
+    "category": "Office Equipment",
+    "supplier_name": "PT Sumber Jaya Abadi",
+    "purchase_price": 850000,
+    "selling_price": 975000,
+    "stock": 20,
+    "reorder_level": 5,
+    "is_active": true
+  },
+  {
+    "sku": "GBU-102",
+    "name": "Barcode Scanner Pro",
+    "category": "Warehouse Equipment",
+    "supplier_name": "PT Logistik Nusantara",
+    "purchase_price": 450000,
+    "selling_price": 650000,
+    "stock": 8,
+    "reorder_level": 4,
+    "is_active": true
+  },
+  {
+    "sku": "GBU-103",
+    "name": "Label Roll 100x150",
+    "category": "Consumables",
+    "supplier_name": "CV Kemas Makmur",
+    "purchase_price": 18000,
+    "selling_price": 25000,
+    "stock": 120,
+    "reorder_level": 30,
+    "is_active": true
+  }
+]

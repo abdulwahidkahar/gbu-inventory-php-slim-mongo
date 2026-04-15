@@ -1,0 +1,21 @@
+### Health check
+GET http://localhost:8080/health
+
+### List inventory items
+GET http://localhost:8080/api/inventory-items
+
+### Create inventory item
+POST http://localhost:8080/api/inventory-items
+Content-Type: application/json
+
+{
+  "sku": "GBU-001",
+  "name": "Printer Thermal",
+  "category": "Office Equipment",
+  "supplier_name": "PT Sumber Jaya Abadi",
+  "purchase_price": 850000,
+  "selling_price": 975000,
+  "stock": 20,
+  "reorder_level": 5,
+  "is_active": true
+}
